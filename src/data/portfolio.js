@@ -59,6 +59,15 @@ export const PROJECT = [
         demo: "https://mini-notion-clone-five.vercel.app/",
         repo: "#",
     },
+    {
+        id: 6,
+        file: "gamis-custom.jsx",
+        title: "E-Commerce Gamis",
+        description: "Web e-commerce yang menyediakan pilihan gamis-gamis dengan konsep desain yang dapat ditentukan sendiri.",
+        stack: ["Next.JS", "TailwindCSS", "MySQL", "Midtrans", "Supabase"],
+        demo: "https://gamis-custom-app-web.vercel.app/",
+        repo: "#",
+    },
 ];
 
 export const EXPERIENCE = [
