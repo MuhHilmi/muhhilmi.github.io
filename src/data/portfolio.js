@@ -10,7 +10,7 @@ export const PROFILE = {
     linkedin: "https://linkedin.com/in/muh-hilmi-abdul-aziz-798381325/",
     photo: photoProfile,
     cvUrl: "/CV Muh. Hilmi Abdul Aziz.pdf",
-    portfolioPdfUrl: "",
+    portfolioPdfUrl: "/Portfolio_Muh_Hilmi_Abdul_Aziz.pdf",
 };
 
 export const PROJECT = [
