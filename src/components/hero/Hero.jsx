@@ -56,13 +56,13 @@ function Hero() {
                 </div>
                 {/* Bio muncul setelah animasi selesai */}
                 {done && (
-                    <p className="animate-fade-in -mt-4 max-w-lg px-5 pb-8 text-sm leading-relaxed text-slate-400 sm:px-8 sm:pb-12 sm:text-base">
+                    <p className="animate-fade-in -mt-4 px-5 pb-8 text-sm leading-relaxed text-slate-400 sm:px-8 sm:pb-12 sm:text-base">
                         {PROFILE.bio}
                     </p>
                 )}
             </div>
             {/* Tombol kontak dan media sosial */}
-            <div className="mt-6 flex flex-warp gap-3">
+            <div className="mt-6 flex flex-wrap gap-3">
                 <ActionLink
                     href={`mailto:${PROFILE.email}`}
                     icon={Mail}

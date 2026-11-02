@@ -4,7 +4,7 @@ export const PROFILE = {
     name: "Muh. Hilmi Abdul Aziz",
     role: "Junior full-stack web developer",
     location: "Cianjur, Indonesia",
-    bio: "Saya membangun aplikasi web yang cepat, rapi, dan nyaman dipakai. Fokus di Laravel, React, dan arsitektur yang scalable.",
+    bio: "Lulusan S1 Teknik Informatika dengan pengalaman +1 tahun di bidang pengembangan perangkat lunak dan infrastruktur IT. Memiliki keahlian sebagai Fullstack Developer yang terbukti dalam merancang, membangun, dan memelihara aplikasi web sistem informasi sekolah, e-commerce, hingga aplikasi sistem pemesanan (booking) berbasis waktu. Terbiasa mengelola siklus pengembangan aplikasi dari backend, frontend, hingga manajemen database. Siap berkontribusi secara produktif sebagai Junior IT Developer / Software Engineer.",
     email: "muhhilmiabdulaziz@gmail.com",
     github: "https://github.com/muhhilmi",
     linkedin: "https://linkedin.com/in/muh-hilmi-abdul-aziz-798381325/",
@@ -71,6 +71,13 @@ export const PROJECT = [
 ];
 
 export const EXPERIENCE = [
+    {
+        hash: "g7fq73z",
+        date: "2026",
+        title: "Full-Stack Developer",
+        org: "PT Farkatech International Nexus",
+        message: "Merancang dan mengembangkan aplikasi Sistem Booking Lapangan berbasis web dengan mengintegrasikan Payment Gateway Midtrans melalui API dan webhook untuk mengotomatisasi proses reservasi serta pembayaran, membangun sistem backend manajemen jadwal guna mencegah double booking secara real-time, dan mengembangkan antarmuka frontend yang responsif dan user-friendly untuk memudahkan pelanggan dalam melihat ketersediaan serta melakukan pemesanan lapangan.",
+    },
     {
         hash: "7d2e881",
         date: "2024 — 2025",
