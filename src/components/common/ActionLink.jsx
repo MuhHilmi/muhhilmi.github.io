@@ -7,9 +7,10 @@ function ActionLink({
     external = false,
 }) {
     const variants = {
-        primary: "bg-amber-400 text-slate-950",
-        outline: "border border-slate-700 text-slate-100",
-        teal: "border border-teal-400 text-teal-400",
+        primary: "bg-light text-floor hover:bg-white",
+        outline: "border border-wall/50 text-white hover:border-light",
+        dark: "bg-floor text-white hover:bg-moss",
+        darkOutline: "border-2 border-floor text-floor hover:bg-floor hover:text-white",
     };
 
     return (
@@ -18,9 +19,9 @@ function ActionLink({
             download={download || undefined}
             target={external ? "_blank" : undefined}
             rel={external ? "noopener noreferrer" : undefined}
-            className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-transform hover:-translate-y-0.5 ${variants[variant]}`}
+            className={`inline-flex max-w-full items-center gap-2 break-all rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${variants[variant]}`}
         >
-            {Icon && <Icon size={16} />}
+            {Icon && <Icon size={16} className="shrink-0" />}
             {children}
         </a>
     );

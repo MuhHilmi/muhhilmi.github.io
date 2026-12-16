@@ -25,20 +25,17 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#0A0E14] text-slate-100">
-      <Header
-        activeSection={activeSection}
-        onNavigate={handleNavigate}
-      />
-      <main className="mx-auto max-w-5xl px-4 sm:px-6">
+    <div className="min-h-screen">
+      <Header activeSection={activeSection} onNavigate={handleNavigate} />
+      <main>
         <Hero />
         <AboutSection />
         <ProjectSection />
         <ExperienceSection />
         <SkillsSection />
         <ContactSection />
-        <Footer />
       </main>
+      <Footer />
     </div>
   );
 }

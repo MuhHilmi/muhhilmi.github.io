@@ -1,7 +1,7 @@
 export const NAV_TABS = [
-    { id: 'about', label: 'about.tsx' },
-    { id: 'projects', label: 'projects.tsx' },
-    { id: 'experience', label: 'experience.log' },
-    { id: 'skills', label: 'skills.json' },
-    { id: 'contact', label: 'contact.tsx' },
+    { id: 'about', label: 'Tentang' },
+    { id: 'projects', label: 'Proyek' },
+    { id: 'experience', label: 'Pengalaman' },
+    { id: 'skills', label: 'Keahlian' },
+    { id: 'contact', label: 'Kontak' },
 ]

@@ -1,7 +1,9 @@
+import { PROFILE } from "../../data/portfolio";
+
 function Footer() {
     return (
-        <footer className="py-8 text-center font-mono text-xs text-slate-500">
-            {"// built with React - " + new Date().getFullYear()}
+        <footer className="mx-auto max-w-6xl px-5 py-8 text-sm text-mist sm:px-8">
+            © {new Date().getFullYear()} {PROFILE.name}. Dibuat dengan React.
         </footer>
     );
 }

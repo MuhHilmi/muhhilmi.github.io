@@ -1,46 +1,36 @@
-import SectionLabel from "../components/common/SectionLabel";
+import Section from "../components/common/Section";
 import { SKILLS } from "../data/portfolio";
 
-function SkillsSection() {
-    const categories = Object.entries(SKILLS);
+const CATEGORY = { frontend: "Frontend", backend: "Backend", tools: "Perkakas" };
+const NAME = {
+    react: "React",
+    tailwindcss: "Tailwind CSS",
+    "next.js": "Next.js",
+    express: "Express",
+    laravel: "Laravel",
+    git: "Git",
+    vitest: "Vitest",
+    figma: "Figma",
+};
 
+function SkillsSection() {
     return (
-        <section
-            id="skills"
-            className="scroll-mt-16 py-16"
-        >
-            <SectionLabel index="04" title="Keahlian" />
-            <div className="overflow-x-auto rounded-lg border border-slate-800 bg-[#10151D] p-5 font-mono text-sm sm:p-6">
-                <div className="text-slate-400">{"{"}</div>
-                {categories.map(([category, items], catIndex) => (
-                    <div key={category} className="pl-4">
-                        <div className="text-teal-400">
-                            {'"' + category + '": {'}
-                        </div>
-                        {items.map((item, index) => (
-                            <div
-                                key={item.name}
-                                className="flex flex-wrap gap-x-2 pl-4"
-                            >
-                                <span className="text-amber-400">
-                                    {'"' + item.name + '"'}
-                                </span>
-                                <span className="text-slate-500">:</span>
-                                <span className="text-slate-400">
-                                    {'"' + item.version + '"'}
-                                    {index < items.length - 1 ? "," : ""}
-                                </span>
-                            </div>
-                        ))}
-                        <div className="text-slate-400">
-                            {"}"}
-                            {catIndex < categories.length - 1 ? "," : ""}
-                        </div>
+        <Section id="skills" title="Keahlian">
+            <div className="grid gap-10 sm:grid-cols-3">
+                {Object.entries(SKILLS).map(([category, items]) => (
+                    <div key={category}>
+                        <h3 className="border-b-2 border-wall pb-3 text-lg font-bold">
+                            {CATEGORY[category] ?? category}
+                        </h3>
+                        <ul className="mt-4 space-y-2 text-xl text-light">
+                            {items.map((item) => (
+                                <li key={item.name}>{NAME[item.name] ?? item.name}</li>
+                            ))}
+                        </ul>
                     </div>
                 ))}
-                <div className="text-slate-400">{"}"}</div>
             </div>
-        </section>
+        </Section>
     );
 }
 

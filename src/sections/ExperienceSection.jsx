@@ -1,34 +1,21 @@
-import SectionLabel from "../components/common/SectionLabel";
-import ExperienceItem from "../components/experience/ExperienceItem";
+import Section from "../components/common/Section";
 import { EXPERIENCE } from "../data/portfolio";
 
 function ExperienceSection() {
     return (
-        <section
-            id="experience"
-            className="scroll-mt-16 py-16"
-        >
-            <SectionLabel
-                index="03"
-                title="Pengalaman"
-            />
-            <div className="rounded-lg border border-slate-800 bg-[#10151D] p-5 sm:p-6">
-                <p className="mb-5 font-mono text-xs text-slate-500">
-                    $ git log --oneline --decorate
-                </p>
-                <div className="relative pl-6">
-                    {/* Garis timeline */}
-                    <div className="absolute bottom-2 left-[7px] top-2 w-px bg-slate-800" />
-                    {/* Daftar pengalaman */}
-                    {EXPERIENCE.map((experience) => (
-                        <ExperienceItem
-                            key={experience.hash}
-                            experience={experience}
-                        />
-                    ))}
-                </div>
-            </div>
-        </section>
+        <Section id="experience" title="Pengalaman">
+            <ol className="border-l-2 border-line">
+                {EXPERIENCE.map((item) => (
+                    <li key={item.hash} className="relative pb-12 pl-7 last:pb-0">
+                        <span aria-hidden="true" className="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-wall" />
+                        <p className="text-sm font-semibold text-wall">{item.date}</p>
+                        <h3 className="mt-1 text-xl font-bold sm:text-2xl">{item.title}</h3>
+                        <p className="font-medium text-light">{item.org}</p>
+                        <p className="mt-3 max-w-2xl leading-relaxed text-mist">{item.message}</p>
+                    </li>
+                ))}
+            </ol>
+        </Section>
     );
 }
 

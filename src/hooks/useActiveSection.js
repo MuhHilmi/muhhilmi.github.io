@@ -4,7 +4,7 @@ import { NAV_TABS } from "../data/navigation";
 const SECTION_IDS = NAV_TABS.map((tab) => tab.id);
 
 function useActiveSection() {
-    const [activeSection, setActiveSection] = useState("about");
+    const [activeSection, setActiveSection] = useState("");
 
     useEffect(() => {
         const sections = SECTION_IDS

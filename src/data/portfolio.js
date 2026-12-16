@@ -9,7 +9,7 @@ export const PROFILE = {
     github: "https://github.com/muhhilmi",
     linkedin: "https://linkedin.com/in/muh-hilmi-abdul-aziz-798381325/",
     photo: photoProfile,
-    cvUrl: "/CV Muh Hilmi Abdul Aziz.pdf",
+    cvUrl: "/CV Muh. Hilmi Abdul Aziz.pdf",
     portfolioPdfUrl: "/Portfolio_Muh_Hilmi_Abdul_Aziz.pdf",
 };
 
