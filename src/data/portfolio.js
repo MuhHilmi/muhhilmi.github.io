@@ -20,7 +20,7 @@ export const PROJECT = [
         title: "Website SMK Kesehatan",
         description: "Website sekolah merupakan media informasi digital yang menyediakan berbagai informasi mengenai profil, kegiatan, fasilitas, berita, pengumuman, serta layanan akademik sekolah bagi siswa, guru, orang tua, dan masyarakat.",
         stack: ["Laravel", "Blade", "MySQL"],
-        demo: "#",
+        demo: "https://smkkesehatancianjur.sch.id",
         repo: "#",
     },
     {
@@ -44,7 +44,7 @@ export const PROJECT = [
     {
         id: 4,
         file: "booking-app.blade.php",
-        title: "Aplikasi Sistem Booking",
+        title: "Aplikasi Sistem Booking Lapang",
         description: "Aplikasi Sistem Booking Lapang yang dibuat untuk mempermudah dalam melakukan booking lapang tanpa perlu konfirmasi ke pihak lapang.",
         stack: ["Laravel", "Blade", "MySQL", "TailwindCSS"],
         demo: "#",

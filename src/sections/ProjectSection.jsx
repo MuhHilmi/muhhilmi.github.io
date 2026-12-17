@@ -32,7 +32,7 @@ function ProjectSection() {
                         <div className="flex flex-wrap items-start gap-3 md:w-40 md:flex-col md:items-end">
                             {hasLink(project.demo) && (
                                 <ActionLink href={project.demo} icon={ArrowUpRight} variant="primary" external>
-                                    Coba demo
+                                    Buka app
                                 </ActionLink>
                             )}
                             {hasLink(project.repo) && (
